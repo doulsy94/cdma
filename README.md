@@ -1,1 +1,1 @@
-# cdma1
+# cdma
